@@ -24,11 +24,16 @@ npx whynet example.com
 
 [Read the guide](https://github.com/Hiheys/whynet#readme) · [Report an issue](https://github.com/Hiheys/whynet/issues)
 
+## [Keyform · Spotify Keychain Generator](https://spotify-keychain-web.vercel.app/)
+
+Paste a Spotify track, album, artist or playlist link into [Keyform](https://spotify-keychain-web.vercel.app/) to design a keychain in your browser. Choose from four shapes, pick a round or heart-shaped opening, and rotate the 3D preview to check the colors. Export an **STL** or a **two-color 3MF** for your slicer.
+
+I keep the [original Python desktop app](https://github.com/Hiheys/Spotify-keychain-generator-3D) available as a public backup.
+
 ## More projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Spotify Keychain Generator](https://github.com/Hiheys/Spotify-keychain-generator-3D) | Turns a Spotify link into a printable STL keychain with a scannable code. | Python, CadQuery |
 | [Oh My Posh AutoInstaller](https://github.com/Hiheys/Oh-my-posh-AutoInstaller) | Automates the setup of a custom terminal prompt on Windows. | PowerShell |
 | [ESP32-C3 Animated Face](https://github.com/Hiheys/GC9A01-TFT-1.28-Round-display-ESP32C3) | Draws a face that blinks, winks and changes expressions on a round TFT display. | Arduino, GC9A01 |
 | [Personal portfolio](https://bartoszkaczmarek.tech) | A home for my projects and experience. | Next.js, Tailwind CSS |
